@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="1" passed="1" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-06-24T03:22:07 WAT" name="Suite" finished-at="2026-06-24T03:22:11 WAT" duration-ms="3896">
+    <groups>
+    </groups>
+    <test started-at="2026-06-24T03:22:07 WAT" name="Test" finished-at="2026-06-24T03:22:11 WAT" duration-ms="3896">
+      <class name="com.todo.tests.AddTodoTest">
+        <test-method is-config="true" signature="setupTest(java.lang.String)[pri:0, instance:com.todo.tests.AddTodoTest@74235045]" started-at="2026-06-24T03:22:07 WAT" name="setupTest" finished-at="2026-06-24T03:22:10 WAT" duration-ms="2972" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setupTest -->
+        <test-method signature="iCanAddTodo()[pri:1, instance:com.todo.tests.AddTodoTest@74235045]" started-at="2026-06-24T03:22:10 WAT" name="iCanAddTodo" finished-at="2026-06-24T03:22:10 WAT" duration-ms="490" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- iCanAddTodo -->
+        <test-method is-config="true" signature="cleanTest()[pri:0, instance:com.todo.tests.AddTodoTest@74235045]" started-at="2026-06-24T03:22:10 WAT" name="cleanTest" finished-at="2026-06-24T03:22:11 WAT" duration-ms="376" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- cleanTest -->
+      </class> <!-- com.todo.tests.AddTodoTest -->
+    </test> <!-- Test -->
+  </suite> <!-- Suite -->
+</testng-results>
